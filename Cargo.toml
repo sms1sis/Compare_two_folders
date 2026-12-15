@@ -1,6 +1,6 @@
 [package]
 name = "cmpf"
-version = "5.3.1"
+version = "5.3.2"
 edition = "2024"
 authors = ["sms1sis <sadimsajid2004@gmail.com>"]
 license = "GPL-3.0-or-later"
